@@ -1,0 +1,9 @@
+accidents_gold:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: accidents_gold.duckdb
+      threads: 4
+      settings:
+        TimeZone: UTC

@@ -1,0 +1,14 @@
+version: 2
+models:
+  - name: gold_accidents_by_hour
+    description: Nombre d'accidents par heure de la journée (24 lignes).
+    columns:
+      - name: hour
+        data_tests: [unique, not_null]
+  - name: gold_accidents_by_dep
+    description: Nombre d'accidents par département, avec part de nuit et en agglomération.
+    columns:
+      - name: dep
+        data_tests: [unique, not_null]
+  - name: gold_hour_by_weekday
+    description: Nombre d'accidents par jour de la semaine et par heure.

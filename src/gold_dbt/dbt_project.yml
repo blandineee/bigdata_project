@@ -1,0 +1,11 @@
+name: accidents_gold
+version: "1.0.0"
+profile: accidents_gold
+model-paths: ["models"]
+test-paths: ["tests"]
+models:
+  accidents_gold:
+    gold:
+      +materialized: external
+flags:
+  send_anonymous_usage_stats: false
