@@ -13,7 +13,7 @@ dbt-duckdb (pip install boto3 duckdb dbt-duckdb).
 - Name: injury road accidents in France, 2025, "Caract_2025.csv" (ONISR / Ministère de l'Intérieur)
 - URL: https://www.data.gouv.fr/datasets/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2025
 - License: Licence Ouverte
-- Download date: [TODO]
+- Download date: 2026-12-09
 - Size: 4,145,849 bytes, 55,093 rows (original 6.6 MB; column `adr` dropped, no row removed)
 
 ## Problem statement
